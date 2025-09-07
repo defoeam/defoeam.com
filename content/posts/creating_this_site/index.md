@@ -1,9 +1,9 @@
 +++
 title = "Creating this site"
-date = "2025-08-04"
+date = "2025-09-07"
 +++
-This is how I created this site blah blah Hugo blah blah github pages blah ci/cd blah.
+This site was created using the [Hugo](https://gohugo.io/) static site framework hosted on GitHub Pages.
 
 <!--more-->
 
-*MORE DETAILS THAT ARE HIDDEN UNTIL YOU CLICK*
+Using Hugo with a minimalist theme like [hugo-theme-console](https://themes.gohugo.io/themes/hugo-theme-console/) matches how I build software. Hugo lets me write in Markdown keep everything in version control and generate a static site with no server side dependencies which is ideal for clean CI/CD and immutable deployments. The console style theme keeps the UI simple and avoids heavy client side frameworks or design bloat so I do not spend time on JavaScript build pipelines or CSS details. 
