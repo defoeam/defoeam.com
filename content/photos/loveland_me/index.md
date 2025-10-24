@@ -5,7 +5,7 @@ title = "Colorado, US"
 type = "gallery"
 +++
 
-A photo of me taken at the Loveland Pass in Colorado during my friendgroup's first annual ski trip. 
+A photo of me taken at the Loveland Pass in Colorado during my friend group's first annual ski trip. 
 
 Shortly after this photo was taken, our camera drone lost battery over a nearby valley. We ended up climbing down in an attempt to find it. During our search, we found what appeared to be an abandoned campsite under roughly a foot of snow. 
 
