@@ -2,4 +2,6 @@
 title: "Anthony DeFoe"
 ---
 
-Welcome to my personal website! I'm Anthony DeFoe, and this is where I share my projects, thoughts, and experiences.
+Hi, I'm Anthony DeFoe 👋
+
+Welcome to my personal website, there's not much here at the moment, but seeing that you're here--feel free to take a look around!

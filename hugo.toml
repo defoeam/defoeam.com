@@ -14,8 +14,9 @@ relativeURLs = false
   path = "github.com/mrmierzejewski/hugo-theme-console"
 
 [params]
-  description = "Anthony DeFoe's website"
+  description = "Anthony DeFoe's personal site"
   animateStyle = "animate-fade-up" # Animation style for content
+  favicon = "/favicon.ico"
 
 [[params.navlinks]]
   name = "/about"
