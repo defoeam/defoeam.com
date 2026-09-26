@@ -3,7 +3,7 @@ draft = false
 title = '/experience'
 +++
 
-*Connect with me on [LinkedIn](https://www.linkedin.com/in/amdefoe/).*
+*Connect with me on [LinkedIn](https://www.linkedin.com/in/amdefoe/)*
 
 # ./full-time-roles:
 - **Medtronic**: Software Cloud Engineer II ~ *Jul 2026 - Current*
